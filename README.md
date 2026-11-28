@@ -3,7 +3,7 @@ This is an exploratory data analysis project focused on consumer complaints in t
 # 🛠️ Tools Used:
 MySQL: Data exploration, data cleaning, querying, aggregation, and analysis.
 Microsoft Power BI: Data visualization,DAX, KPI creation, interactive dashboards, and trend analysis.
-# Business Questions:
+# ❓ Business Questions:
 The analysis aims to answer the following business questions:
 - Do consumer complaints show any seasonal patterns?
 - Which financial products receive the most complaints, and what are their most common issues?
