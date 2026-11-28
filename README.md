@@ -29,4 +29,12 @@ Untimely Response Rate is showing a significant rise from the year 2020 to 2021.
 Further operational data would be required to identify the factors contributing to untimely responses.
 
 # 🖼️ Dashboard Preview:
+Page 1:
+<img width="1437" height="807" alt="page1" src="https://github.com/user-attachments/assets/9acb8bd0-cdfd-48f7-8be4-b7b36f3496f5" />
+
+Page 2:
+<img width="1326" height="745" alt="Page2" src="https://github.com/user-attachments/assets/dae8974e-360c-414e-9c00-2db49a88fd5f" />
+
+Page 3:
+<img width="1438" height="807" alt="Page3" src="https://github.com/user-attachments/assets/cfda6ee0-d9e8-4a28-9272-fe89569b3216" />
 
