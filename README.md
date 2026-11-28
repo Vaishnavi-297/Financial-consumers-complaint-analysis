@@ -1,2 +1,32 @@
-# Financial-consumers-complaint-analysis
-Analysis of consumer complaints in the financial sector using SQL and Power BI
+## 📋 Financial-consumers-complaint-analysis
+This is an exploratory data analysis project focused on consumer complaints in the financial sector using SQL and Power BI. The project investigates complaint trends, financial products, reported issues, company responses, and response timeliness to identify patterns and areas requiring further attention.
+# 🛠️ Tools Used:
+MySQL: Data exploration, data cleaning, querying, aggregation, and analysis.
+Microsoft Power BI: Data visualization, KPI creation, interactive dashboards, and trend analysis.
+# Business Questions:
+The analysis aims to answer the following business questions:
+1. Do consumer complaints show any seasonal patterns?
+2. Which financial products receive the most complaints, and what are their most common issues?
+3. How are consumer complaints typically resolved?
+4. Can any insights be identified from complaints with untimely responses?
+# 📌 Insights & Analysis:
+1. Do consumer complaints show any seasonal patterns?
+
+Overall the complaints by year chart is not showing any seasonal pattern but drilling through the chart for January and November months we can say that complaints are continuously increasing from the year 2019 and that too because of the increase of the issue of Managing an account. The product  contributing majorly is Checking or savings account. That means about 50%(approx.) of the consumers have complaints related to their accounts. This issue stresses to lay more focus on the same issue and product.
+
+3. Which products present the most complaints? What are its most common issues?
+
+Checking or Savings accounts received the highest number of complaints among financial product categories. Within this product category, Managing an account related issues accounted for approximately 83% of complaints, indicating that complaint volume is heavily concentrated around account-management concerns.
+
+5. How are complaints typically resolved?
+
+Complaints are most commonly closed with explanations. However, the company's response category does not necessarily indicate consumer satisfaction or whether the underlying issue was fully resolved. 
+
+7. Can you learn anything from the complaints with untimely responses?
+
+Top 5 states based on untimely response rate are Indiana, Iowa, Oregon, Pennsylvania and  North Dakota.
+Untimely Response Rate is showing a significant rise from the year 2020 to 2021. It can be because of certain reasons like operational capacity of the companies, complaints complexities, the volume of complaints, etc. Also, North Dakota covers 50% of the total untimely responses in the year 2021. 
+Further operational data would be required to identify the factors contributing to untimely responses.
+
+# 🖼️ Dashboard Preview:
+
