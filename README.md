@@ -2,15 +2,23 @@
 This is an exploratory data analysis project focused on consumer complaints in the financial sector using SQL and Power BI. The project investigates complaint trends, financial products, reported issues, company responses, and response timeliness to identify patterns and areas requiring further attention.
 # 🛠️ Tools Used:
 MySQL: Data exploration, data cleaning, querying, aggregation, and analysis.
-Microsoft Power BI: Data visualization, KPI creation, interactive dashboards, and trend analysis.
+Microsoft Power BI: Data visualization,DAX, KPI creation, interactive dashboards, and trend analysis.
 # Business Questions:
 The analysis aims to answer the following business questions:
-1. Do consumer complaints show any seasonal patterns?
-2. Which financial products receive the most complaints, and what are their most common issues?
-3. How are consumer complaints typically resolved?
-4. Can any insights be identified from complaints with untimely responses?
+- Do consumer complaints show any seasonal patterns?
+- Which financial products receive the most complaints, and what are their most common issues?
+- How are consumer complaints typically resolved?
+- Can any insights be identified from complaints with untimely responses?
 # 📌 What I did?
-
+-  Used SQL to perform exploratory data analysis and investigate patterns within consumer complaint data.
+-  Developed KPIs to track key complaint metrics and response performance.
+-  Analyzed complaint trends over time, including yearly and monthly patterns.
+-  Performed comparative analysis across financial products, issues, states, submission channels, and company response categories.
+-  Calculated percentages and response rates to evaluate complaint distribution and response timeliness.
+-  Designed a multi-page Power BI dashboard to present the analysis in a structured and user-friendly format.
+-  Used charts, KPI cards, slicers, and filters to make the dashboard interactive and support dynamic data exploration.
+-  Validated key dashboard metrics and analytical findings using SQL queries.
+-  Interpreted the results to identify significant patterns, observations, and areas that may require further investigation.
 # 🔍 Insights & Analysis:
 1. Do consumer complaints show any seasonal patterns?
 
